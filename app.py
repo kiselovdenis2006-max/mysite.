@@ -1,4 +1,4 @@
-```python
+python
 import os
 from datetime import datetime
 from flask import Flask, request, render_template_string, Response
@@ -51,13 +51,10 @@ def admin():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
-```
 
-```text
+text
 flask
 gunicorn
-```
 
-```text
+text
 web: gunicorn app:app
-```
